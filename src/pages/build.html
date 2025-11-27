@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Green Positive | Certification</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --green-light: #dbf3dd;
+      --green-medium: #31902d;
+      --green-dark: #1b4220;
+      --green-accent: #8dd497;
+      --background: #fcfbf5;
+      --text-primary: #23762f;
+      --text-secondary: #395634;
+      --text-muted: #78966d;
+      --shadow-light: rgba(35, 118, 47, 0.15);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Mulish', 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--background);
+      color: var(--text-primary);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 1rem;
+    }
+
+    .logo {
+      display: block;
+      max-width: 200px;
+      margin: 2rem auto 3rem;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 4rem;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      margin-bottom: 0.2rem;
+      color: var(--green-dark);
+      text-shadow: 1px 1px 3px var(--shadow-light);
+    }
+
+    header h2 {
+      font-weight: 600;
+      font-size: 1.75rem;
+      color: var(--green-medium);
+      margin-top: 0.5rem;
+    }
+
+    /* Cards Grid */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+      gap: 2rem;
+      margin-bottom: 5rem;
+    }
+
+    .card {
+      background: white;
+      border-radius: 1rem;
+      padding: 2rem 1.5rem 2.25rem;
+      box-shadow: 0 5px 15px var(--shadow-light);
+      display: flex;
+      flex-direction: column;
+      align-items: start;
+      text-align: left;
+      cursor: default;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 30px var(--green-dark);
+    }
+
+    .card .icon-wrapper {
+      margin-bottom: 1.25rem;
+      width: 56px;
+      height: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 12px;
+      background: var(--green-light);
+      box-shadow: 0 0 10px var(--green-medium);
+    }
+
+    .card h3 {
+      color: var(--green-dark);
+      font-weight: 700;
+      font-size: 1.33rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .card p {
+      font-size: 1rem;
+      color: var(--text-secondary);
+      margin-bottom: 1.2rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.7rem 1.8rem;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 1rem;
+      color: white;
+      background: var(--green-medium);
+      text-decoration: none;
+      box-shadow: 0 7px 20px var(--shadow-light);
+      user-select: none;
+      transition: background-color 0.25s ease;
+    }
+    .btn:hover,
+    .btn:focus {
+      background: var(--green-dark);
+      outline: none;
+    }
+
+    .btn.secondary {
+      color: var(--green-medium);
+      background: transparent;
+      border: 2.5px solid var(--green-medium);
+      box-shadow: none;
+    }
+    .btn.secondary:hover,
+    .btn.secondary:focus {
+      background: var(--green-medium);
+      color: white;
+    }
+
+    /* Section How it Works */
+    .how-it-works {
+      margin-bottom: 6rem;
+      text-align: center;
+    }
+    .how-it-works h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--green-dark);
+      margin-bottom: 3rem;
+      letter-spacing: 0.05em;
+    }
+    .steps {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2.5rem;
+      justify-content: center;
+    }
+    .step {
+      background: white;
+      flex: 0 1 260px;
+      border-radius: 1rem;
+      padding: 1.8rem 1.4rem 2rem;
+      box-shadow: 0 5px 15px var(--shadow-light);
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      align-items: start;
+    }
+    .step .icon-wrapper {
+      margin-bottom: 1rem;
+      width: 38px;
+      height: 38px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 10px;
+      background: var(--green-light);
+      box-shadow: 0 0 6px var(--green-medium);
+    }
+    .step h4 {
+      font-weight: 700;
+      color: var(--green-dark);
+      font-size: 1.25rem;
+      margin-bottom: 0.75rem;
+    }
+    .step p {
+      color: var(--text-secondary);
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+
+    footer {
+      border-top: 1px solid var(--green-light);
+      margin-top: 4rem;
+      padding: 1.5rem 0;
+      text-align: center;
+      color: var(--text-muted);
+      font-weight: 600;
+      user-select: none;
+      font-size: 0.9rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 720px) {
+      header h1 {
+        font-size: 2.25rem;
+      }
+      header h2 {
+        font-size: 1.25rem;
+      }
+      .cards {
+        grid-template-columns: 1fr;
+      }
+      .step {
+        flex-basis: 100%;
+      }
+    }
+  </style>
+
+  <div class="main-content container">
+    <img src="https://greenpositive.org/wp-content/uploads/2025/06/Green-Positive_-Logo-600x69.png" alt="Green Positive Logo" class="logo" />
+
+    <header>
+      <h1>Green Positive</h1>
+      <h2>Certification for 100% Renewable Buildings</h2>
+    </header>
+
+    <section class="cards">
+      <article class="card">
+        <div class="icon-wrapper" aria-hidden="true">
+          <svg width="56" height="56" fill="none">
+            <rect x="9" y="16" width="30" height="22" rx="6" fill="#dbf3dd"/>
+            <rect x="18" y="14" width="14" height="24" rx="4" fill="#31902d"/>
+            <rect x="23" y="27" width="4" height="11" rx="1" fill="#e2efdf"/>
+            <ellipse cx="25" cy="11" rx="8" ry="4" fill="#8dd497"/>
+          </svg>
+        </div>
+        <h3>Already 100% Renewable?</h3>
+        <p>Certify your building to highlight your commitment to a sustainable future and showcase your leadership.</p>
+        <a href="#Profile" class="btn">Get Certified</a>
+      </article>
+
+      <article class="card">
+        <div class="icon-wrapper" aria-hidden="true">
+          <svg width="56" height="56" fill="none">
+            <rect x="13" y="10" width="28" height="32" rx="6" fill="#dbf3dd"/>
+            <rect x="18" y="15" width="22" height="26" rx="4" fill="#6fc575"/>
+            <rect x="21" y="20" width="14" height="3" rx="1" fill="#f2f9f3"/>
+            <rect x="21" y="26" width="14" height="3" rx="1" fill="#f2f9f3"/>
+            <rect x="21" y="32" width="10" height="3" rx="1" fill="#f2f9f3"/>
+          </svg>
+        </div>
+        <h3>Not Yet 100% Renewable?</h3>
+        <p>Submit your energy data, purchase I-RECs, and join the path to carbon neutrality.</p>
+        <a href="#Profile" class="btn secondary">Submit Data</a>
+      </article>
+
+      <article class="card">
+        <div class="icon-wrapper" aria-hidden="true">
+          <svg width="56" height="56" fill="none">
+            <circle cx="28" cy="28" r="22" fill="#dbf3dd"/>
+            <ellipse cx="28" cy="32" rx="14" ry="8" fill="#8dd497"/>
+            <path d="M28 16a14 14 0 0 0 0 28" stroke="#318c2b" stroke-width="3"/>
+            <path d="M33 26l-5 6 6 5" stroke="#1f4210" stroke-width="3" fill="none"/>
+          </svg>
+        </div>
+        <h3>Why Green Positive?</h3>
+        <p>Enhance your brand, reduce your carbon footprint, and join a movement for sustainable change.</p>
+      </article>
+
+      <article class="card">
+        <div class="icon-wrapper" aria-hidden="true">
+          <svg width="56" height="56" fill="none">
+            <circle cx="28" cy="24" r="12" fill="#dbf3dd"/>
+            <circle cx="28" cy="24" r="9" fill="#31902d"/>
+            <rect x="22" y="36" width="4" height="12" rx="2" fill="#6fc575"/>
+            <rect x="30" y="36" width="4" height="12" rx="2" fill="#8dd497"/>
+          </svg>
+        </div>
+        <h3>Benefits</h3>
+        <p>Attract eco-conscious tenants, boost your reputation, and demonstrate leadership in sustainability.</p>
+      </article>
+    </section>
+
+    <section class="how-it-works">
+      <h2 class="steps-heading">How it Works</h2>
+      <div class="steps">
+        <article class="step" aria-labelledby="step1-title">
+          <div class="icon-wrapper" aria-hidden="true">
+            <svg width="32" height="32" fill="none">
+              <ellipse cx="16" cy="18" rx="10" ry="7" fill="#dbf3dd"/>
+              <ellipse cx="16" cy="15" rx="10" ry="6" fill="#31902d"/>
+              <ellipse cx="16" cy="15" rx="10" ry="6" stroke="#2a4c14" stroke-width="1" fill="none"/>
+            </svg>
+          </div>
+          <h4 id="step1-title">Step 1</h4>
+          <p>Provide energy consumption data of your building.</p>
+        </article>
+
+        <article class="step" aria-labelledby="step2-title">
+          <div class="icon-wrapper" aria-hidden="true">
+            <svg width="32" height="32" fill="none">
+              <rect x="7" y="7" width="18" height="18" rx="6" fill="#dbf3dd"/>
+              <rect x="18" y="15" width="22" height="26" rx="4" fill="#6fc575"/>
+              <rect x="21" y="20" width="14" height="3" rx="1" fill="#f2f9f3"/>
+              <rect x="21" y="26" width="14" height="3" rx="1" fill="#f2f9f3"/>
+              <rect x="21" y="32" width="10" height="3" rx="1" fill="#f2f9f3"/>
+            </svg>
+          </div>
+          <h4 id="step2-title">Step 2</h4>
+          <p>The system calculates required I-RECs for carbon neutrality.</p>
+        </article>
+
+        <article class="step" aria-labelledby="step3-title">
+          <div class="icon-wrapper" aria-hidden="true">
+            <svg width="32" height="32" fill="none">
+              <ellipse cx="16" cy="20" rx="8" ry="4" fill="#dbf3dd"/>
+              <ellipse cx="16" cy="16" rx="8" ry="4" fill="#31902d"/>
+              <ellipse cx="16" cy="16" rx="8" ry="4" stroke="#2a4c14" stroke-width="1" fill="none"/>
+            </svg>
+          </div>
+          <h4 id="step3-title">Step 3</h4>
+          <p>Purchase I-RECs to offset emissions.</p>
+        </article>
+
+        <article class="step" aria-labelledby="step4-title">
+          <div class="icon-wrapper" aria-hidden="true">
+            <svg width="32" height="32" fill="none">
+              <rect x="7" y="7" width="18" height="18" rx="6" fill="#dbf3dd"/>
+              <rect x="11" y="11" width="12" height="12" rx="6" fill="#31902d"/>
+              <circle cx="16" cy="16" r="3" fill="#e0f0d4"/>
+            </svg>
+          </div>
+          <h4 id="step4-title">Step 4</h4>
+          <p>Receive Green Positive Certification.</p>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 Green Positive | All rights reserved</p>
+    </footer>
+  </div>
